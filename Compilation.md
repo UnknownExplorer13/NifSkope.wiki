@@ -12,6 +12,6 @@
    * Note: Menu layout and versions may differ; these were the ones available last I checked the installer (20/03/2023).
 6. Finish the installation process.
 7. Open "NifSkope.pro" using Qt Creator.
-8. Set it up for MSVC 2019 64-bit (just check the box and click "Configure Project")
-9. In the bottom left of the window is a monitor icon that says "Debug" below it. Click the monitor and set it to "Release".
+8. Set it up for MSVC 2019 64-bit (check the box and click "Configure Project")
+9. In the bottom left of the window is a monitor icon that says "Debug" below it; click the monitor and set it to "Release".
 10. Click the hammer in the bottom left and enjoy.
