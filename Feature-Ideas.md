@@ -4,6 +4,8 @@ A list of features I'd like to implement at some point. These features will prob
 
 * A spell to automate the setup of specific shader types (Default, Environment Mapping, Glow, etc.)
 
-* More warnings for things that might CTD Skyrim (as suggested by mathy)
+* <s>More BSXFlags warnings for things that might CTD Skyrim (as suggested by mathy)</s> - **IMPLEMENTED**
+
+* Shader flag warnings (as suggested by Lilum)
 
 * A graph/node-based visual editor widget similar to [Skyrim VFX Editor](https://github.com/jgernandt/skyrim-vfx-editor) (very unlikely given my severe lack of coding knowledge)
